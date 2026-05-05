@@ -1,0 +1,1680 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>EAZY CREDIT - Hand Book</title>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="EazyCredit - Africa's trusted credit infrastructure platform"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400;1,600;1,700;1,800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/3.4.1/css/bootstrap.min.css"
+    />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+
+    <style>
+      /* ===== BASE ===== */
+      body {
+        font-family: "Open Sans", arial, sans-serif;
+        color: #494d55;
+        font-size: 14px;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      html,
+      body {
+        height: 100%;
+      }
+      .page-wrapper {
+        min-height: 100%;
+        margin-bottom: -50px;
+      }
+      .page-wrapper:after {
+        content: "";
+        display: block;
+        height: 50px;
+      }
+      .footer {
+        min-height: 50px;
+      }
+      p {
+        line-height: 1.5;
+      }
+      a {
+        color: #0191f3;
+        -webkit-transition: all 0.4s ease-in-out;
+        transition: all 0.4s ease-in-out;
+      }
+      a:hover {
+        text-decoration: underline;
+        color: #0174c2;
+      }
+      a:focus {
+        text-decoration: none;
+      }
+
+      /* ===== HEADER ===== */
+      header img {
+        display: block;
+        width: 100%;
+      }
+
+      /* ===== FOOTER ===== */
+      .footer {
+        background: #2e4995;
+        color: #fff;
+        padding: 20px 0;
+         text-align: center;
+  width: 100%;
+      }
+      .footer a {
+        color: #00f9ff;
+      }
+
+      /* ===== DOCUMENT WRAPPER ===== */
+      .doc-wrapper {
+        padding: 45px 0;
+        background: #f9f9fb;
+      }
+      .doc-body {
+        position: relative;
+      }
+     .doc-header {
+  margin-bottom: 30px;
+  text-align: center;
+  width: 100%;
+  clear: both;
+}
+      .doc-header .doc-title {
+        color: #0191f3;
+        margin-top: 0;
+        font-size: 36px;
+      }
+      .doc-header .meta {
+        color: #a2a6af;
+      }
+
+      /* ===== CONTENT ===== */
+      .doc-content {
+        margin-left: 260px;
+      }
+
+      .section-title {
+        font-size: 20px;
+        margin-bottom: 20px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid #d7d7d7;
+      }
+      .section-title .fa {
+        color: #0191f3;
+      }
+
+      section {
+        margin-bottom: 40px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #efefef;
+      }
+      section:last-child {
+        border-bottom: none;
+      }
+
+      pre {
+        background: #f5f5f5;
+        border: 1px solid #e3e3e3;
+        border-radius: 4px;
+        padding: 10px 15px;
+        font-size: 13px;
+        font-family: "Open Sans", sans-serif;
+        white-space: pre-wrap;
+        word-wrap: break-word;
+        color: #494d55;
+      }
+
+      /* ===== SCREENSHOT ===== */
+      .screenshot-container {
+        margin-top: 15px;
+        margin-bottom: 15px;
+        text-align: center;
+      }
+      .screenshot-container img {
+        border: 1px solid #f0f0f0;
+        max-width: 100%;
+      }
+
+      /* ===== CALLOUT BLOCKS ===== */
+      .callout-block {
+        padding: 30px;
+        border-radius: 4px;
+        position: relative;
+        margin-bottom: 30px;
+      }
+      .callout-block .icon-holder {
+        font-size: 30px;
+        position: absolute;
+        left: 30px;
+        top: 30px;
+        color: rgba(0, 0, 0, 0.25);
+      }
+      .callout-block .content {
+        margin-left: 60px;
+      }
+      .callout-block .content p:last-child {
+        margin-bottom: 0;
+      }
+      .callout-block .callout-title {
+        margin-top: 0;
+        margin-bottom: 5px;
+        color: rgba(0, 0, 0, 0.65);
+      }
+      .callout-success {
+        background: #27dec6;
+        color: #fff;
+      }
+      .callout-warning {
+        background: #0191f3;
+        color: #fff;
+      }
+      .callout-info {
+        background: #58bbee;
+        color: #fff;
+      }
+      .callout-danger {
+        background: #f77b6b;
+        color: #fff;
+      }
+
+      /* ===== SIDEBAR ===== */
+      .doc-sidebar {
+        position: absolute;
+        left: 15px;
+        top: 0;
+        width: 230px;
+      }
+      .doc-menu {
+        list-style: none;
+        padding-left: 0;
+        background: #edeeef;
+        overflow-y: scroll;
+        height: 700px;
+        padding-bottom: 200px;
+      }
+      .doc-menu > li > a {
+        display: block;
+        padding: 6px 15px;
+        border-left: 4px solid transparent;
+        color: #616670;
+        font-size: 13px;
+      }
+      .doc-menu > li > a:hover,
+      .doc-menu > li > a:focus {
+        color: #0191f3;
+        text-decoration: none;
+        background: none;
+      }
+      .doc-menu > li.active > a {
+        background: none;
+        border-left: 4px solid #0191f3;
+        color: #0191f3;
+        font-weight: 600;
+      }
+      .doc-sub-menu {
+        list-style: none;
+        padding-left: 0;
+      }
+      .doc-sub-menu > li {
+        margin-bottom: 6px;
+        font-size: 12px;
+      }
+      .doc-sub-menu > li:first-child {
+        padding-top: 5px;
+      }
+      .doc-sub-menu > li > a {
+        display: block;
+        color: #616670;
+        padding: 0;
+        padding-left: 34px;
+        background: none;
+      }
+      .doc-sub-menu > li > a:hover {
+        color: #0191f3;
+        text-decoration: none;
+        background: none;
+      }
+      .doc-sub-menu > li.active > a {
+        color: #0191f3;
+      }
+
+      /* ===== LOAN DETAIL TABLE ===== */
+      .loan-detail-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 15px 0;
+        font-size: 13px;
+      }
+      .loan-detail-table th {
+        background: #0191f3;
+        color: #fff;
+        padding: 8px 12px;
+        text-align: left;
+        font-weight: 600;
+      }
+      .loan-detail-table td {
+        padding: 7px 12px;
+        border-bottom: 1px solid #e3e3e3;
+        vertical-align: top;
+      }
+      .loan-detail-table tr:nth-child(even) td {
+        background: #f5f9ff;
+      }
+      .loan-detail-table tr:last-child td {
+        border-bottom: none;
+      }
+      .loan-detail-table td:first-child {
+        font-weight: 600;
+        color: #333;
+        width: 160px;
+      }
+
+      /* ===== HOW IT WORKS ===== */
+      .how-it-works-steps {
+        display: -webkit-flex;
+        display: flex;
+        gap: 12px;
+        -webkit-flex-wrap: wrap;
+        flex-wrap: wrap;
+        margin: 15px 0;
+      }
+      .step-box {
+        -webkit-flex: 1;
+        flex: 1;
+        min-width: 150px;
+        border: 1px solid #e3e3e3;
+        border-top: 3px solid #0191f3;
+        background: #fff;
+        padding: 15px;
+        border-radius: 4px;
+        text-align: center;
+      }
+      .step-box .step-num {
+        font-size: 32px;
+        font-weight: 700;
+        color: #0191f3;
+        display: block;
+        line-height: 1;
+        margin-bottom: 6px;
+      }
+      .step-box p {
+        margin: 0;
+        font-size: 13px;
+        color: #616670;
+      }
+
+      /* ===== PORTFOLIO TABLE ===== */
+      .portfolio-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 15px 0;
+        font-size: 13px;
+      }
+      .portfolio-table th {
+        background: #0191f3;
+        color: #fff;
+        padding: 9px 12px;
+        text-align: left;
+        font-weight: 600;
+        border: 1px solid #0174c2;
+      }
+      .portfolio-table td {
+        padding: 8px 12px;
+        border: 1px solid #e3e3e3;
+        vertical-align: middle;
+      }
+      .portfolio-table tr:nth-child(even) td {
+        background: #f5f9ff;
+      }
+      .portfolio-table td:first-child {
+        font-weight: 600;
+        color: #0191f3;
+      }
+
+      /* ===== BTN ===== */
+      .btn-orange {
+        background: #0191f3;
+        border: 1px solid #0191f3;
+        color: #fff !important;
+        font-weight: 600;
+        font-size: 14px;
+        padding: 8px 20px;
+        border-radius: 4px;
+        display: inline-block;
+        text-decoration: none;
+        margin-top: 10px;
+        transition: background 0.3s;
+      }
+      .btn-orange:hover {
+        background: #0174c2;
+        text-decoration: none;
+      }
+
+      /* ===== SECTION BADGE ===== */
+      .section-badge {
+        display: inline-block;
+        background: #0191f3;
+        color: #fff;
+        font-size: 11px;
+        font-weight: 600;
+        padding: 2px 8px;
+        border-radius: 3px;
+        margin-left: 8px;
+        vertical-align: middle;
+      }
+
+      /* ===== RESPONSIVE ===== */
+      @media (max-width: 991px) {
+        .doc-content {
+          margin-left: 0;
+        }
+        .doc-sidebar {
+          position: static;
+          width: 100%;
+          margin-bottom: 30px;
+        }
+        .doc-menu {
+          height: auto;
+          max-height: 300px;
+        }
+      }
+
+      @media print {
+  .doc-sidebar {
+    display: none !important;
+  }
+  .doc-content {
+    margin-left: 0 !important;
+  }
+  header img {
+    max-height: 150px;
+    width: 100% !important;
+  }
+  .btn-orange {
+    display: none !important;
+  }
+  .callout-block {
+    border: 1px solid #ccc !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .loan-detail-table th,
+  .portfolio-table th {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  section {
+    page-break-inside: avoid;
+  }
+}
+
+      @media (max-width: 991px) {
+  .doc-content {
+    margin-left: 0;
+  }
+  .doc-sidebar {
+    display: none;
+  }
+}
+    </style>
+  </head>
+  <body class="body-orange">
+    <div class="page-wrapper">
+      <!-- HEADER -->
+      <header>
+        <img
+          src="resource/home-image.png"
+          style="width: 100%"
+          alt="EazyCredit Banner"
+        />
+      </header>
+
+      <div class="text-center" style="padding: 20px 0;">
+  <button onclick="window.print()" class="btn-orange">
+    <i class="fa fa-download"></i> Download as PDF
+  </button>
+</div>
+
+      <!-- DOCUMENT WRAPPER -->
+      <div class="doc-wrapper">
+        <div class="container">
+          <!-- DOC TITLE -->
+          <div id="doc-header" class="doc-header text-center">
+            <h1 class="doc-title">EAZY CREDIT</h1>
+            <h3>Hand Book</h3>
+          </div>
+
+          <!-- DOC BODY -->
+          <div class="doc-body">
+            <!-- ===================== CONTENT ===================== -->
+            <div class="doc-content">
+              <div class="content-inner">
+                <!-- ===== OVERVIEW ===== -->
+                <section id="overview">
+                  <div class="row">
+                    <h3 class="section-title">
+                      <i class="fa fa-hand-o-right"></i> Overview
+                    </h3>
+                    <h4>Welcome to EazyCredit</h4>
+                    <p>
+                      EazyCredit is Africa's trusted credit infrastructure
+                      platform — smart, inclusive lending for individuals,
+                      businesses, and digital platforms across Africa. We are
+                      licensed by the
+                      <strong>Central Bank of Nigeria</strong> and your data is
+                      protected under the <strong>NDPC</strong>.
+                    </p>
+                    <pre>
+EazyCredit offers the following loan categories:
+
+1. Personal Loans  — Eazy Salad, Eazy Flex, Eazy Salad Pro, EduFi
+2. Business Loans  — Eazy Biz, Eazy Asset, Eazy Group Loan, Eazy Invoice
+3. Loan Portfolio  — Full comparison of all products side by side
+4. Apply           — Online loan application form
+5. Calculator      — Estimate your repayments instantly
+6. Contact         — Reach our support team anytime
+7. Privacy Policy  — How we protect your personal data
+                                </pre
+                    >
+                  </div>
+                  <div class="row">
+                    <div class="col-md-12">
+                      <div class="screenshot-container">
+                        <img
+                          class="img-responsive"
+                          src="resource/frame-1.png"
+                          alt="EazyCredit Home Page"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- ===== HOW IT WORKS ===== -->
+                <section id="how-it-works">
+                  <div class="row">
+                    <h3 class="section-title">
+                      <i class="fa fa-hand-o-right"></i> How It Works
+                    </h3>
+                    <h4>
+                      From Application to Cash — Every Loan Follows These 3
+                      Steps
+                    </h4>
+                    <p>
+                      No matter which loan product you choose, the process is
+                      the same — simple, fast, and online.
+                    </p>
+                    <div class="how-it-works-steps">
+                      <div class="step-box">
+                        <span class="step-num">1.</span>
+                        <strong>Apply Online in Minutes</strong>
+                        <p>
+                          Fill out the short application form with your details
+                          and upload the required documents.
+                        </p>
+                      </div>
+                      <div class="step-box">
+                        <span class="step-num">2.</span>
+                        <strong>Get an Instant Decision</strong>
+                        <p>
+                          Our system reviews your application immediately and
+                          gives you a quick response.
+                        </p>
+                      </div>
+                      <div class="step-box">
+                        <span class="step-num">3.</span>
+                        <strong>Loan Is Credited Directly</strong>
+                        <p>
+                          Once approved, your loan is disbursed straight to your
+                          account — no delays, no hassle.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- <div class="row">
+                                <div class="col-md-12">
+                                    <div class="screenshot-container">
+                                        <img class="img-responsive" src="eazycredit-how-it-works.png" alt="How It Works Steps">
+                                    </div>
+                                </div>
+                            </div> -->
+                </section>
+
+                <!-- ===== PERSONAL LOANS ===== -->
+                <section id="personal-loans">
+                  <div class="row">
+                    <h3 class="section-title">
+                      <i class="fa fa-hand-o-right"></i> Personal Loans
+                    </h3>
+                    <!-- <div class="screenshot-container">
+                                    <img class="img-responsive" src="resource/frame-4.png" width="" alt="Eazy Flex Page">
+                                </div> -->
+                    <p>
+                      Quick, flexible loans for salary earners, students, and
+                      individuals. All personal loan products are listed below
+                      with their full details.
+                    </p>
+                  </div>
+
+                  <!-- Eazy Salad -->
+                  <div class="row" style="margin-bottom: 30px">
+                    <h4 id="eazy-salad">
+                      1. Eazy Salad &nbsp;<span class="section-badge"
+                        >Salary Advance</span
+                      >
+                    </h4>
+                    <p>
+                      Get quick access to your salary when you need it most.
+                      Eazy Salad is a salary advance loan for salaried Nigerians
+                      with consistent income.
+                    </p>
+                    <table class="loan-detail-table">
+                      <tr>
+                        <th colspan="2">Eazy Salad — Loan Details</th>
+                      </tr>
+                      <tr>
+                        <td>Eligibility</td>
+                        <td>
+                          Salaried Nigerians with at least 3 months of
+                          consistent income
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>Loan Amount</td>
+                        <td>₦100,000 – ₦1,000,000</td>
+                      </tr>
+                      <tr>
+                        <td>Tenor</td>
+                        <td>1 – 3 months</td>
+                      </tr>
+                      <tr>
+                        <td>Interest Rate</td>
+                        <td>5% flat</td>
+                      </tr>
+                      <tr>
+                        <td>Repayment</td>
+                        <td>Salary deduction with grace period allowed</td>
+                      </tr>
+                    </table>
+                    <!-- <div class="screenshot-container">
+                                    <img class="img-responsive" src="eazycredit-eazy-salad-page.png" alt="Eazy Salad Page">
+                                </div> -->
+                  </div>
+
+                  <!-- Eazy Flex -->
+                  <div class="row" style="margin-bottom: 30px">
+                    <h4 id="eazy-flex">
+                      2. Eazy Flex &nbsp;<span class="section-badge"
+                        >Flexible Loan</span
+                      >
+                    </h4>
+                    <p>
+                      Medium-term funding for individuals who require
+                      flexibility in repayment and use of funds. Supports
+                      personal projects, relocation, and business expansion.
+                    </p>
+                    <table class="loan-detail-table">
+                      <tr>
+                        <th colspan="2">Eazy Flex — Loan Details</th>
+                      </tr>
+                      <tr>
+                        <td>Eligibility</td>
+                        <td>
+                          Nigerians with verified income or self-employed
+                          individuals
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>Loan Amount</td>
+                        <td>₦100,000 – ₦5,000,000</td>
+                      </tr>
+                      <tr>
+                        <td>Tenor</td>
+                        <td>Up to 12 months</td>
+                      </tr>
+                      <tr>
+                        <td>Interest Rate</td>
+                        <td>Competitive rate (based on risk profile)</td>
+                      </tr>
+                      <tr>
+                        <td>Repayment</td>
+                        <td>Direct debit or post-dated cheques</td>
+                      </tr>
+                    </table>
+                    <!-- <div class="screenshot-container">
+                                    <img class="img-responsive" src="eazycredit-eazy-flex-page.png" alt="Eazy Flex Page">
+                                </div> -->
+                  </div>
+
+                  <!-- Eazy Salad Pro -->
+                  <div class="row" style="margin-bottom: 30px">
+                    <h4 id="eazy-salad-pro">
+                      3. Eazy Salad Pro &nbsp;<span class="section-badge"
+                        >Extended Personal</span
+                      >
+                    </h4>
+                    <p>
+                      Designed for salary earners with steady income who need
+                      higher limits or longer repayment periods. Suitable for
+                      larger personal projects, relocations, or high-value
+                      purchases.
+                    </p>
+                    <table class="loan-detail-table">
+                      <tr>
+                        <th colspan="2">Eazy Salad Pro — Loan Details</th>
+                      </tr>
+                      <tr>
+                        <td>Eligibility</td>
+                        <td>
+                          Nigerians with at least 3 months of consistent salary
+                          history
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>Loan Amount</td>
+                        <td>₦100,000 – ₦5,000,000</td>
+                      </tr>
+                      <tr>
+                        <td>Tenor</td>
+                        <td>1 – 12 months</td>
+                      </tr>
+                      <tr>
+                        <td>Interest Rate</td>
+                        <td>5% flat monthly</td>
+                      </tr>
+                      <tr>
+                        <td>Repayment</td>
+                        <td>Direct debit or salary deduction</td>
+                      </tr>
+                    </table>
+                    <!-- <div class="screenshot-container">
+                                    <img class="img-responsive" src="eazycredit-eazy-salad-pro-page.png" alt="Eazy Salad Pro Page">
+                                </div> -->
+                  </div>
+
+                  <!-- EduFi -->
+                  <div class="row" style="margin-bottom: 30px">
+                    <h4 id="edufi">
+                      4. EduFi &nbsp;<span class="section-badge"
+                        >Education Finance</span
+                      >
+                    </h4>
+                    <p>
+                      Education financing for students and guardians to cover
+                      tuition and academic expenses, paid directly to the
+                      institution.
+                    </p>
+                    <table class="loan-detail-table">
+                      <tr>
+                        <th colspan="2">EduFi — Loan Details</th>
+                      </tr>
+                      <tr>
+                        <td>Eligibility</td>
+                        <td>
+                          Students or guardians in recognized institutions with
+                          a guarantor
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>Loan Amount</td>
+                        <td>₦500,000 – ₦20,000,000</td>
+                      </tr>
+                      <tr>
+                        <td>Tenor</td>
+                        <td>1 – 12 months</td>
+                      </tr>
+                      <tr>
+                        <td>Interest Rate</td>
+                        <td>5% flat</td>
+                      </tr>
+                      <tr>
+                        <td>Repayment</td>
+                        <td>Monthly; early repayment allowed</td>
+                      </tr>
+                    </table>
+                    <!-- <div class="screenshot-container">
+                                    <img class="img-responsive" src="eazycredit-edufi-page.png" alt="EduFi Page">
+                                </div> -->
+                  </div>
+
+                  <a
+                    href="https://eazy-credit.vercel.app/apply"
+                    class="btn-orange"
+                    ><i class="fa fa-pencil"></i> Apply for a Personal Loan</a
+                  >
+                </section>
+
+                <!-- ===== BUSINESS LOANS ===== -->
+                <section id="business-loans">
+                  <div class="row">
+                    <h3 class="section-title">
+                      <i class="fa fa-hand-o-right"></i> Business / SME Loans
+                    </h3>
+                    <!-- <div class="screenshot-container">
+                                    <img class="img-responsive" src="resource/frame-5.png" width="" alt="Eazy Flex Page">
+                                </div> -->
+                    <p>
+                      Tailored financing to help small and medium businesses
+                      grow, manage cash flow, expand operations, and unlock cash
+                      from invoices.
+                    </p>
+                  </div>
+
+                  <!-- Eazy Biz -->
+                  <div class="row" style="margin-bottom: 30px">
+                    <h4 id="eazy-biz">
+                      1. Eazy Biz &nbsp;<span class="section-badge"
+                        >Working Capital</span
+                      >
+                    </h4>
+                    <p>
+                      Working capital loans for registered SMEs to manage cash
+                      flow, expand operations, or finance inventory purchases.
+                      Helps businesses stay competitive and sustainable.
+                    </p>
+                    <table class="loan-detail-table">
+                      <tr>
+                        <th colspan="2">Eazy Biz — Loan Details</th>
+                      </tr>
+                      <tr>
+                        <td>Eligibility</td>
+                        <td>
+                          CAC-registered Nigerian SMEs with at least 1 year of
+                          operation
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>Loan Amount</td>
+                        <td>₦1,000,000 – ₦100,000,000</td>
+                      </tr>
+                      <tr>
+                        <td>Tenor</td>
+                        <td>3 – 12 months</td>
+                      </tr>
+                      <tr>
+                        <td>Interest Rate</td>
+                        <td>Competitive rates</td>
+                      </tr>
+                      <tr>
+                        <td>Repayment</td>
+                        <td>Flexible; may require collateral or guarantor</td>
+                      </tr>
+                    </table>
+                    <!-- <div class="screenshot-container">
+                      <img
+                        class="img-responsive"
+                        src="eazycredit-eazy-biz-page.png"
+                        alt="Eazy Biz Page"
+                      />
+                    </div> -->
+                  </div>
+
+                  <!-- Eazy Asset -->
+                  <div class="row" style="margin-bottom: 30px">
+                    <h4 id="eazy-asset">
+                      2. Eazy Asset &nbsp;<span class="section-badge"
+                        >Asset Financing</span
+                      >
+                    </h4>
+                    <p>
+                      Enables individuals and businesses to acquire essential
+                      equipment, vehicles, or machinery without full upfront
+                      payment. The financed asset serves as partial security.
+                    </p>
+                    <table class="loan-detail-table">
+                      <tr>
+                        <th colspan="2">Eazy Asset — Loan Details</th>
+                      </tr>
+                      <tr>
+                        <td>Eligibility</td>
+                        <td>
+                          Nigerians with verifiable income or CAC-registered
+                          SMEs
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>Loan Amount</td>
+                        <td>Up to ₦30M (individuals) / ₦100M (businesses)</td>
+                      </tr>
+                      <tr>
+                        <td>Tenor</td>
+                        <td>1 – 12 months</td>
+                      </tr>
+                      <tr>
+                        <td>Interest Rate</td>
+                        <td>Based on asset and tenor</td>
+                      </tr>
+                      <tr>
+                        <td>Repayment</td>
+                        <td>Monthly; equity contribution of 25% required</td>
+                      </tr>
+                    </table>
+                    <!-- <div class="screenshot-container">
+                      <img
+                        class="img-responsive"
+                        src="eazycredit-eazy-asset-page.png"
+                        alt="Eazy Asset Page"
+                      />
+                    </div> -->
+                  </div>
+
+                  <!-- Eazy Group Loan -->
+                  <div class="row" style="margin-bottom: 30px">
+                    <h4 id="eazy-group-loan">
+                      3. Eazy Group Loan &nbsp;<span class="section-badge"
+                        >Staff Group Credit</span
+                      >
+                    </h4>
+                    <p>
+                      Supports employees of partner organizations by providing
+                      group-based SME financing guaranteed by their employer.
+                      Ideal for salary earners in onboarded companies.
+                    </p>
+                    <table class="loan-detail-table">
+                      <tr>
+                        <th colspan="2">Eazy Group Loan — Loan Details</th>
+                      </tr>
+                      <tr>
+                        <td>Eligibility</td>
+                        <td>Staff of onboarded organizations</td>
+                      </tr>
+                      <tr>
+                        <td>Loan Amount</td>
+                        <td>Based on employee's take-home pay</td>
+                      </tr>
+                      <tr>
+                        <td>Tenor</td>
+                        <td>3 – 12 months</td>
+                      </tr>
+                      <tr>
+                        <td>Interest Rate</td>
+                        <td>4.5% flat</td>
+                      </tr>
+                      <tr>
+                        <td>Repayment</td>
+                        <td>Deducted and remitted by employer</td>
+                      </tr>
+                    </table>
+                    <!-- <div class="screenshot-container">
+                                    <img class="img-responsive" src="eazycredit-eazy-group-loan-page.png" alt="Eazy Group Loan Page">
+                                </div> -->
+                  </div>
+
+                  <!-- Eazy Invoice -->
+                  <div class="row" style="margin-bottom: 30px">
+                    <h4 id="eazy-invoice">
+                      4. Eazy Invoice &nbsp;<span class="section-badge"
+                        >Invoice Financing</span
+                      >
+                    </h4>
+                    <p>
+                      Short-term financing for SMEs awaiting payment on verified
+                      local purchase orders (LPOs) or invoices from reputable
+                      clients. Helps execute contracts without liquidity strain.
+                    </p>
+                    <table class="loan-detail-table">
+                      <tr>
+                        <th colspan="2">Eazy Invoice — Loan Details</th>
+                      </tr>
+                      <tr>
+                        <td>Eligibility</td>
+                        <td>
+                          Nigerian SMEs with verified unpaid invoices or LPOs
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>Loan Amount</td>
+                        <td>₦500,000 – ₦100,000,000</td>
+                      </tr>
+                      <tr>
+                        <td>Tenor</td>
+                        <td>1 – 6 months</td>
+                      </tr>
+                      <tr>
+                        <td>Interest Rate</td>
+                        <td>5% flat rate</td>
+                      </tr>
+                      <tr>
+                        <td>Repayment</td>
+                        <td>Based on client payment schedule</td>
+                      </tr>
+                    </table>
+                    <!-- <div class="screenshot-container">
+                      <img
+                        class="img-responsive"
+                        src="eazycredit-eazy-invoice-page.png"
+                        alt="Eazy Invoice Page"
+                      />
+                    </div> -->
+                  </div>
+
+                  <a
+                    href="https://eazy-credit.vercel.app/apply"
+                    class="btn-orange"
+                    ><i class="fa fa-pencil"></i> Apply for a Business Loan</a
+                  >
+                </section>
+
+                <!-- ===== LOAN PORTFOLIO ===== -->
+                <section id="loan-portfolio">
+                  <div class="row">
+                    <h3 class="section-title">
+                      <i class="fa fa-hand-o-right"></i> Loan Product Portfolio
+                    </h3>
+                    <h4>All Products at a Glance</h4>
+                    <p>
+                      One platform. Multiple loan options. Transparent, secure,
+                      and NDPC-compliant financing for individuals, businesses,
+                      and organizations across Nigeria.
+                    </p>
+                  </div>
+                  <div class="row">
+                    <div class="col-md-12">
+                      <div class="screenshot-container">
+                        <img
+                          class="img-responsive"
+                          src="resource/frame2.png"
+                          alt="Loan Portfolio Page"
+                        />
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="row" style="margin-top: 20px">
+                    <h4>Personal Loans</h4>
+                    <div class="table-responsive">
+                      <table class="portfolio-table">
+                        <thead>
+                          <tr>
+                            <th>Product</th>
+                            <th>Description</th>
+                            <th>Loan Amount</th>
+                            <th>Tenor</th>
+                            <th>Interest Rate</th>
+                            <th>Eligibility</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>Eazy Salad</td>
+                            <td>Salary advance before payday</td>
+                            <td>₦100K – ₦1M</td>
+                            <td>1–3 months</td>
+                            <td>5% flat</td>
+                            <td>3-month salary history</td>
+                          </tr>
+                          <tr>
+                            <td>Eazy Flex</td>
+                            <td>Flexible loans for urgent personal needs</td>
+                            <td>₦100K – ₦5M</td>
+                            <td>Up to 12 months</td>
+                            <td>Risk-based</td>
+                            <td>Verifiable income</td>
+                          </tr>
+                          <tr>
+                            <td>Eazy Salad Pro</td>
+                            <td>Extended personal loans for salary earners</td>
+                            <td>₦100K – ₦5M</td>
+                            <td>1–12 months</td>
+                            <td>5% flat monthly</td>
+                            <td>3+ months salary</td>
+                          </tr>
+                          <tr>
+                            <td>EduFi</td>
+                            <td>Education financing for tuition/fees</td>
+                            <td>₦500K – ₦20M</td>
+                            <td>1–12 months</td>
+                            <td>5% flat</td>
+                            <td>Students/guardians + guarantor</td>
+                          </tr>
+                          <tr>
+                            <td>Eazy Credit Staff Loan</td>
+                            <td>Internal staff loan scheme</td>
+                            <td>₦50K – ₦5M</td>
+                            <td>1–12 months</td>
+                            <td>3.5% flat monthly</td>
+                            <td>EazyCredit staff, HR endorsement</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+
+                  <div class="row" style="margin-top: 20px">
+                    <h4>Business / SME Loans</h4>
+                    <div class="table-responsive">
+                      <table class="portfolio-table">
+                        <thead>
+                          <tr>
+                            <th>Product</th>
+                            <th>Description</th>
+                            <th>Loan Amount</th>
+                            <th>Tenor</th>
+                            <th>Interest Rate</th>
+                            <th>Eligibility</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>Eazy Biz</td>
+                            <td>Working capital for SMEs</td>
+                            <td>₦1M – ₦100M</td>
+                            <td>3–12 months</td>
+                            <td>Competitive</td>
+                            <td>CAC-registered, 1yr+ operation</td>
+                          </tr>
+                          <tr>
+                            <td>Eazy Asset</td>
+                            <td>Asset/equipment financing</td>
+                            <td>Up to ₦100M</td>
+                            <td>1–12 months</td>
+                            <td>Asset-based</td>
+                            <td>Verifiable income / CAC SMEs</td>
+                          </tr>
+                          <tr>
+                            <td>Eazy Group Loan</td>
+                            <td>Group staff credit (employer-guaranteed)</td>
+                            <td>Based on salary</td>
+                            <td>3–12 months</td>
+                            <td>4.5% flat</td>
+                            <td>Staff of onboarded organizations</td>
+                          </tr>
+                          <tr>
+                            <td>Eazy Invoice</td>
+                            <td>Invoice/LPO financing</td>
+                            <td>₦500K – ₦100M</td>
+                            <td>1–6 months</td>
+                            <td>5% flat</td>
+                            <td>SMEs with verified unpaid invoices</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+
+                  <!-- <div class="row" style="margin-top:20px">
+                                <div class="screenshot-container">
+                                    <img class="img-responsive" src="eazycredit-portfolio-table.png" alt="Portfolio Table">
+                                </div>
+                            </div> -->
+
+                  <a
+                    href="https://eazy-credit.vercel.app/products/portfolio"
+                    class="btn-orange"
+                    ><i class="fa fa-external-link"></i> View Full Portfolio
+                    Online</a
+                  >
+                </section>
+
+                <!-- ===== APPLY ===== -->
+                <section id="apply">
+                  <div class="row">
+                    <h3 class="section-title">
+                      <i class="fa fa-hand-o-right"></i> How to Apply
+                    </h3>
+                    <h4>Online Loan Application</h4>
+                    <p>
+                      Applying for any EazyCredit loan is done entirely online —
+                      no branch visit required. Follow the steps below:
+                    </p>
+                    <pre>
+1. Go to the EazyCredit website at <strong>eazy-credit.vercel.app/apply</strong>
+   or click the <strong>"Get Started"</strong> button on any product page.
+
+2. Fill in your <strong>Personal Information</strong>:
+      - Full Name
+      - Email Address
+      - Telephone Number
+      - BVN (Bank Verification Number)
+
+3. Enter your <strong>Loan Details</strong>:
+      - Loan Amount (how much you need)
+      - Loan Purpose (what the money is for)
+
+4. Provide your <strong>Employment / Business Information</strong>:
+      - Employer or Business Name
+      - Employment Type (Full Time, Part Time, Contract, Self-Employed, etc.)
+      - Monthly Income
+
+5. Upload the required <strong>Documents</strong>:
+      - Work ID / Payslips
+      - Bank Statements (last 3–6 months)
+
+6. Click <strong>"Apply Now"</strong> to submit your application.
+
+7. Our system reviews your application and you receive an <strong>instant decision</strong>.
+
+8. Once approved, the <strong>loan is credited directly to your bank account</strong>.
+                                </pre>
+                  </div>
+                  <!-- <div class="row">
+                                <div class="col-md-12">
+                                    <div class="screenshot-container">
+                                        <img class="img-responsive" src="eazycredit-apply-form.png" alt="Loan Application Form">
+                                    </div>
+                                </div>
+                            </div> -->
+
+                  <div class="row" style="margin-top: 15px">
+                    <h4>Required Documents</h4>
+                    <pre>
+The following documents are required for all loan applications:
+
+  ✔  Work ID / Payslips          — Proof of employment or income
+  ✔  Bank Statements             — Last 3–6 months account history
+  ✔  Bank Verification Number    — BVN linked to your bank account
+  ✔  HR Approval (where needed)  — Required for salary-based and group loans
+                                </pre
+                    >
+                  </div>
+                  <!-- <div class="row">
+                                <div class="col-md-12">
+                                    <div class="screenshot-container">
+                                        <img class="img-responsive" src="eazycredit-apply-documents.png" alt="Required Documents">
+                                    </div>
+                                </div>
+                            </div> -->
+                  <div class="row" style="margin-top: 10px">
+                    <div class="callout-block callout-success">
+                      <div class="icon-holder">
+                        <i class="fa fa-check-circle"></i>
+                      </div>
+                      <div class="content">
+                        <h4 class="callout-title">
+                          Application Submitted Successfully!
+                        </h4>
+                        <p>
+                          After submitting, you will see a confirmation:
+                          <em
+                            >"Thank you! We have received your application and
+                            will review it shortly. We'll be in touch soon."</em
+                          >
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <a
+                    href="https://eazy-credit.vercel.app/apply"
+                    class="btn-orange"
+                    ><i class="fa fa-pencil"></i> Apply Now</a
+                  >
+                </section>
+
+                <!-- ===== CALCULATOR ===== -->
+                <section id="calculator">
+                  <div class="row">
+                    <h3 class="section-title">
+                      <i class="fa fa-hand-o-right"></i> Loan Calculator
+                    </h3>
+                    <h4>Estimate Your Repayments in Seconds</h4>
+                    <p>
+                      Before applying, use the EazyCredit loan calculator to get
+                      an estimate of your monthly repayment, total interest, and
+                      total repayment amount. No commitment required.
+                    </p>
+                    <pre>
+To use the Loan Calculator, please follow the next steps:
+
+1. Click the <strong>Calculator</strong> icon on the EazyCredit homepage or navigation.
+2. A calculator modal will appear. Enter your desired <strong>Loan Amount</strong> in the input field.
+3. Select your <strong>Loan Duration</strong> (1 to 12 months) from the dropdown button.
+4. Click the <strong>"Calculate"</strong> button.
+5. The calculator instantly displays:
+      - Total Repayment
+      - Monthly Repayment
+      - Total Interest
+      - Interest Rate (5% flat)
+6. A result popup will then appear showing your full loan summary.
+7. Click <strong>"Apply Now"</strong> from the result popup to go straight to the application form,
+   or click <strong>"Maybe Later"</strong> if you just want to check figures.
+                                </pre>
+                  </div>
+                  <div class="row">
+                    <div class="col-md-12">
+                      <div class="screenshot-container">
+                        <img
+                          class="img-responsive"
+                          src="resource/frame-6.png"
+                          alt="Loan Calculator Modal"
+                        />
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="row" style="margin-top: 15px">
+                    <h4>Sample Calculation</h4>
+                    <table class="loan-detail-table">
+                      <tr>
+                        <th colspan="2">
+                          Example — ₦500,000 Loan over 3 Months
+                        </th>
+                      </tr>
+                      <tr>
+                        <td>Loan Amount</td>
+                        <td>₦500,000</td>
+                      </tr>
+                      <tr>
+                        <td>Tenor</td>
+                        <td>3 months</td>
+                      </tr>
+                      <tr>
+                        <td>Interest Rate</td>
+                        <td>5% flat per month</td>
+                      </tr>
+                      <tr>
+                        <td>Total Interest</td>
+                        <td>₦75,000</td>
+                      </tr>
+                      <tr>
+                        <td>Total Repayment</td>
+                        <td>₦575,000</td>
+                      </tr>
+                      <tr>
+                        <td>Monthly Repayment</td>
+                        <td>≈ ₦191,667</td>
+                      </tr>
+                    </table>
+                  </div>
+                  <div class="row">
+                    <div class="col-md-12">
+                      <div class="screenshot-container">
+                        <img
+                          class="img-responsive"
+                          src="resource/frame-7.png"
+                          alt="Loan Calculator Modal"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <div class="row" style="margin-top: 10px">
+                    <div class="callout-block callout-warning">
+                      <div class="icon-holder">
+                        <i class="fa fa-info-circle"></i>
+                      </div>
+                      <div class="content">
+                        <h4 class="callout-title">Please Note:</h4>
+                        <p>
+                          The calculator uses a
+                          <strong>5% flat monthly rate</strong> as a base
+                          estimate. Actual rates may vary by loan product and
+                          your credit profile. Use the calculator as a guide
+                          before submitting your application.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- ===== CONTACT ===== -->
+                <section id="contact">
+                  <div class="row">
+                    <h3 class="section-title">
+                      <i class="fa fa-hand-o-right"></i> Contact &amp; Support
+                    </h3>
+                    <h4>Your Support, Our Priority</h4>
+                    <p>
+                      Reach out anytime. Our team is ready to provide quick,
+                      reliable assistance. You can send a message through the
+                      Customer Care page or reach us directly via the channels
+                      below.
+                    </p>
+                     <a href="https://eazy-credit.vercel.app/contact-us" target="_blank" rel="noopener noreferre"
+                    class="btn-orange"
+                    ></i>Customer Care</a
+                  >
+                  </div>
+                  <!-- <div class="row">
+                                <div class="col-md-12">
+                                    <div class="screenshot-container">
+                                        <img class="img-responsive" src="eazycredit-contact-hero.png" alt="Customer Care Page">
+                                    </div>
+                                </div>
+                            </div> -->
+
+                  <div class="row" style="margin-top: 15px">
+                    <h4>Send Us a Message</h4>
+                    <pre>
+To send a message via the Customer Care page, please follow the next steps:
+
+1. Go to <strong>eazy-credit.vercel.app/customer-care</strong>
+2. Scroll down to the <strong>"Tell Us What You Need"</strong> section.
+3. Fill in the following fields:
+      - Full Name
+      - Email Address
+      - Telephone Number
+      - Subject (choose from: Loan Inquiry, Repayment Issue,
+        Technical Support, Account Related, Feedback, Other)
+4. Type your message in the <strong>message box</strong>.
+5. Click <strong>"Send Message"</strong>.
+6. Our team will respond to you promptly.
+                                </pre>
+
+               
+                  </div>
+                  <!-- <div class="row">
+                                <div class="col-md-12">
+                                    <div class="screenshot-container">
+                                        <img class="img-responsive" src="eazycredit-contact-form.png" alt="Contact Form">
+                                    </div>
+                                </div>
+                            </div> -->
+
+                  <div class="row" style="margin-top: 15px">
+                    <h4>Contact Information</h4>
+                    <table class="loan-detail-table">
+                      <tr>
+                        <th colspan="2">EazyCredit — Direct Contact</th>
+                      </tr>
+                      <tr>
+                        <td>Email</td>
+                        <td>
+                          <a href="mailto:info@eazycredit.com.ng"
+                            >info@eazycredit.com.ng</a
+                          >
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>Phone</td>
+                        <td><a href="tel:09030000037">090 3000 0037</a></td>
+                      </tr>
+                      <tr>
+                        <td>WhatsApp</td>
+                        <td>
+                          <a
+                            href="https://wa.me/message/KDMRQJ5WN5GEE1"
+                            target="_blank"
+                            >090 6000 0027 &nbsp;<i
+                              class="fa fa-external-link"
+                            ></i
+                          ></a>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>Website</td>
+                        <td>
+                          <a
+                            href="https://eazy-credit.vercel.app"
+                            target="_blank"
+                            >eazy-credit.vercel.app &nbsp;<i
+                              class="fa fa-external-link"
+                            ></i
+                          ></a>
+                        </td>
+                      </tr>
+                    </table>
+                  </div>
+                  <div class="row">
+                    <div class="col-md-12">
+                      <div class="screenshot-container">
+                        <img
+                          class="img-responsive"
+                          src="resource/frame-8.png"
+                          alt="Contact Info Cards"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <div class="row" style="margin-top: 10px">
+                    <div class="callout-block callout-info">
+                      <div class="icon-holder">
+                        <i class="fa fa-question-circle"></i>
+                      </div>
+                      <div class="content">
+                        <h4 class="callout-title">
+                          FAQs Available on the Support Page
+                        </h4>
+                        <p>
+                          The Customer Care page includes a
+                          <strong>Frequently Asked Questions</strong> section.
+                          Check there first — you might find your answer
+                          instantly without waiting for a reply!
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- ===== PRIVACY POLICY ===== -->
+                <section id="privacy-policy">
+                  <div class="row">
+                    <h3 class="section-title">
+                      <i class="fa fa-hand-o-right"></i> Privacy Policy
+                    </h3>
+                    <h4>How EazyCredit Protects Your Personal Data</h4>
+                    <p>
+                      EazyCredit is committed to protecting your personal data.
+                      We collect only what is necessary, protect it with robust
+                      security measures, and never sell your data to
+                      advertisers. We are fully compliant with Nigerian data
+                      protection laws under the <strong>NDPC</strong>.
+                    </p>
+                    <pre>
+The Privacy Policy covers the following key areas:
+
+  ✔  Information We Collect       — Name, BVN, bank details, identity documents, 
+                                    phone number, location, device info (IP, IMEI, etc.)
+
+  ✔  How We Use It                — To verify identity, create your account, process 
+                                    loans, improve services, communicate with you
+
+  ✔  Legal Basis                  — Consent, contract performance, legitimate business 
+                                    interests, legal/regulatory compliance
+
+  ✔  Who We Share Data With       — Credit bureaus, partner financial institutions, 
+                                    regulatory bodies (only as required by law)
+
+  ✔  Your Rights                  — Right to access, correct, erase, restrict, object, 
+                                    or transfer your data at any time
+
+  ✔  Data Retention               — Kept for at least 1 year after account deactivation 
+                                    per regulatory requirements
+
+  ✔  Cookies                      — Functionality cookies and advertising cookies; 
+                                    you can adjust or decline cookies in your browser
+
+  ✔  Security                     — Encryption, strict access controls, and confidentiality 
+                                    obligations for all staff and third-party partners
+
+  ✔  Contact for Privacy Issues   — Email: info@eazycredit.ng.com
+                                    Phone: +234 903 000 0037
+                                </pre
+                    >
+                  </div>
+                  <div class="row" style="margin-top: 10px">
+                    <div class="callout-block callout-info">
+                      <div class="icon-holder">
+                        <i class="fa fa-shield"></i>
+                      </div>
+                      <div class="content">
+                        <h4 class="callout-title">
+                          Read the Full Privacy Policy
+                        </h4>
+                        <p>
+                          The complete and up-to-date Privacy Policy is
+                          available on our website. Click the link below to read
+                          all sections in full detail.
+                        </p>
+                        <p>
+                          <strong
+                            ><a
+                              href="https://eazy-credit.vercel.app/privacy-policy"
+                              target="_blank" rel="noopener noreferrer"
+                              style="color: #fff"
+                              ><i class="fa fa-external-link"></i>
+                              &nbsp;eazy-credit.vercel.app/privacy-policy</a
+                            ></strong
+                          >
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- ===== SUPPORT CALLOUT ===== -->
+                <section id="support" class="document-section">
+                  <div class="section-container">
+                    <div class="callout-block callout-success">
+                      <div class="icon-holder">
+                        <i class="fa fa-phone"></i>
+                      </div>
+                      <div class="content">
+                        <h4 class="callout-title">Important Note:</h4>
+                        <p>
+                          You can contact us any time &nbsp;—&nbsp;
+                          <strong>Email:</strong>
+                          <a
+                            href="mailto:info@eazycredit.com.ng"
+                            style="color: #fff"
+                            >info@eazycredit.com.ng</a
+                          >
+                          &nbsp;|&nbsp; <strong>Phone:</strong> 090 3000 0037
+                          &nbsp;|&nbsp; <strong>WhatsApp:</strong> 090 6000 0027
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+              </div>
+              <!-- /content-inner -->
+            </div>
+            <!-- /doc-content -->
+
+            <!-- ===================== SIDEBAR ===================== -->
+            <div class="doc-sidebar">
+              <nav id="doc-nav">
+                <ul id="doc-menu" class="nav doc-menu hidden-xs">
+                  <li><a href="#overview">Overview</a></li>
+                  <li><a href="#how-it-works">How It Works</a></li>
+
+                  <li>
+                    <a href="#personal-loans">Personal Loans</a>
+                    <ul class="nav doc-sub-menu">
+                      <li><a href="#eazy-salad">Eazy Salad</a></li>
+                      <li><a href="#eazy-flex">Eazy Flex</a></li>
+                      <li><a href="#eazy-salad-pro">Eazy Salad Pro</a></li>
+                      <li><a href="#edufi">EduFi</a></li>
+                    </ul>
+                  </li>
+
+                  <li>
+                    <a href="#business-loans">Business Loans</a>
+                    <ul class="nav doc-sub-menu">
+                      <li><a href="#eazy-biz">Eazy Biz</a></li>
+                      <li><a href="#eazy-asset">Eazy Asset</a></li>
+                      <li><a href="#eazy-group-loan">Eazy Group Loan</a></li>
+                      <li><a href="#eazy-invoice">Eazy Invoice</a></li>
+                    </ul>
+                  </li>
+
+                  <li><a href="#loan-portfolio">Loan Portfolio</a></li>
+                  <li><a href="#apply">How to Apply</a></li>
+                  <li><a href="#calculator">Calculator</a></li>
+                  <li><a href="#contact">Contact &amp; Support</a></li>
+                  <li><a href="#privacy-policy">Privacy Policy</a></li>
+                  <li><a href="#support">Support</a></li>
+                </ul>
+              </nav>
+            </div>
+            <!-- /doc-sidebar -->
+          </div>
+          <!-- /doc-body -->
+        </div>
+        <!-- /container -->
+      </div>
+      <!-- /doc-wrapper -->
+    </div>
+    <!-- /page-wrapper -->
+
+    <!-- FOOTER -->
+    <footer class="footer text-center">
+      <div class="container">
+        <small class="copyright"
+          >Designed and Developed by
+          <a href="#" target="_blank">Inclusive Village Team</a></small
+        >
+      </div>
+    </footer>
+
+    <!-- JS -->
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+<script>
+  $(document).ready(function () {
+    // Show all sub-menus expanded by default
+    $(".doc-sub-menu").show();
+
+    // Smooth scroll on sidebar link click
+    $("#doc-menu a, .doc-sub-menu a").on("click", function (e) {
+      var target = $(this).attr("href");
+      if (target && target.charAt(0) === "#") {
+        e.preventDefault();
+        $("html, body").animate(
+          { scrollTop: $(target).offset().top - 20 },
+          400,
+        );
+      }
+    });
+
+    // Active sidebar item highlight on scroll
+    $(window).on("scroll", function () {
+      var scrollPos = $(document).scrollTop() + 40;
+      $("[id]").each(function () {
+        if ($(this).is("section") || $(this).closest("section").length === 0) {
+          var id = $(this).attr("id");
+          var sectionTop = $(this).offset().top;
+          if (scrollPos >= sectionTop) {
+            $("#doc-menu li, .doc-sub-menu li").removeClass("active");
+            $('#doc-menu a[href="#' + id + '"], .doc-sub-menu a[href="#' + id + '"]')
+              .closest("li").addClass("active");
+          }
+        }
+      });
+    });
+
+    // Fixed sidebar on scroll
+    var docBodyTop = $('.doc-body').offset().top;
+
+    $(window).on('scroll', function () {
+      var scrollTop = $(window).scrollTop();
+      if (scrollTop >= docBodyTop) {
+        $('.doc-sidebar').css({
+          'position': 'fixed',
+          'top': '20px',
+          'left': 'auto',
+          'width': '230px'
+        });
+      } else {
+        $('.doc-sidebar').css({
+          'position': 'absolute',
+          'top': '0',
+          'left': '15px',
+          'width': '230px'
+        });
+      }
+    });
+
+  });
+</script>
+    
+  </body>
+</html>
